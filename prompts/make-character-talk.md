@@ -25,4 +25,4 @@ Keep each clip under 10 seconds and join clips in your editor.
 
 I broke the whole thing down step by step in this video:
 
-**[Watch it on YouTube](https://www.youtube.com/@JahmalElijahh)**
+**[Watch it on YouTube](https://www.youtube.com/watch?v=EGJAs72mnJw)**
