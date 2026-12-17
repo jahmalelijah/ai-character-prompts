@@ -19,4 +19,4 @@ Claude prompts and skills I use to make AI character videos. Copy them, fill in 
 
 I broke the whole thing down step by step in this video:
 
-**[Watch it on YouTube](https://www.youtube.com/@JahmalElijahh)**
+**[Watch it on YouTube](https://www.youtube.com/watch?v=EGJAs72mnJw)**
