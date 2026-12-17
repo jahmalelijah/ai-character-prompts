@@ -37,4 +37,4 @@ Rules: every script uses a different hook. No fake income numbers. Keep words si
 
 I broke the whole thing down step by step in this video:
 
-**[Watch it on YouTube](https://www.youtube.com/@JahmalElijahh)**
+**[Watch it on YouTube](https://www.youtube.com/watch?v=EGJAs72mnJw)**
