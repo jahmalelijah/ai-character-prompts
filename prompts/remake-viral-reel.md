@@ -26,4 +26,4 @@ Step 3: Give me 3 alternative hooks for my version.
 
 I broke the whole thing down step by step in this video:
 
-**[Watch it on YouTube](https://www.youtube.com/@JahmalElijahh)**
+**[Watch it on YouTube](https://www.youtube.com/watch?v=EGJAs72mnJw)**
