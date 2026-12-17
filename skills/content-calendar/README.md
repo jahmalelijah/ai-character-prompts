@@ -30,4 +30,4 @@ Rules: no two days in a row with the same format. Every 5th day is a direct offe
 
 I broke the whole thing down step by step in this video:
 
-**[Watch it on YouTube](https://www.youtube.com/@JahmalElijahh)**
+**[Watch it on YouTube](https://www.youtube.com/watch?v=EGJAs72mnJw)**
