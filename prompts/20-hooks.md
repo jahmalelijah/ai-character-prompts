@@ -30,4 +30,4 @@ Each under 12 words, spoken out loud, no emojis, no hashtags. Then pick the 3 st
 
 I broke the whole thing down step by step in this video:
 
-**[Watch it on YouTube](https://www.youtube.com/@JahmalElijahh)**
+**[Watch it on YouTube](https://www.youtube.com/watch?v=EGJAs72mnJw)**
